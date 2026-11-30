@@ -6,12 +6,12 @@
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="16"/>
         <source>About</source>
-        <translation type="unfinished"></translation>
+        <translation>Tietoja sovelluksesta</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="32"/>
         <source>Geosubmit location report collector for Sailfish OS</source>
-        <translation type="unfinished"></translation>
+        <translation>Sijaintiraporttien keruusovellus Sailfish OS:lle</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="41"/>
@@ -26,7 +26,7 @@
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="68"/>
         <source>Heavily based on NeoStumbler. Thanks to the NeoStumbler project and everyone involved.</source>
-        <translation type="unfinished"></translation>
+        <translation>Pohjautuu suurelta osin NeoStumbleriin. Kiitos NeoStumbler-projektille ja kaikille projektiin osallistuneille.</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="85"/>
@@ -49,7 +49,7 @@
     <message>
         <location filename="../qml/cover/CoverPage.qml" line="58"/>
         <source>%1 pending</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 odottavaa</translation>
     </message>
 </context>
 <context>
@@ -57,17 +57,17 @@
     <message>
         <location filename="../qml/pages/MainPage.qml" line="40"/>
         <source>Settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Asetukset</translation>
     </message>
     <message>
         <location filename="../qml/pages/MainPage.qml" line="44"/>
         <source>Upload pending</source>
-        <translation type="unfinished"></translation>
+        <translation>Lähetä tiedot</translation>
     </message>
     <message>
         <location filename="../qml/pages/MainPage.qml" line="48"/>
         <source>Refresh</source>
-        <translation type="unfinished"></translation>
+        <translation>Virkistä</translation>
     </message>
     <message>
         <location filename="../qml/pages/MainPage.qml" line="63"/>
@@ -77,38 +77,38 @@
     <message>
         <location filename="../qml/pages/MainPage.qml" line="67"/>
         <source>Status</source>
-        <translation type="unfinished"></translation>
+        <translation>Tila</translation>
     </message>
     <message>
         <location filename="../qml/pages/MainPage.qml" line="72"/>
         <source>Location</source>
-        <translation type="unfinished"></translation>
+        <translation>Paikannus</translation>
     </message>
     <message>
         <location filename="../qml/pages/MainPage.qml" line="77"/>
         <location filename="../qml/pages/MainPage.qml" line="151"/>
         <source>Cell</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mobiiliverkko</translation>
     </message>
     <message>
         <location filename="../qml/pages/MainPage.qml" line="79"/>
         <source>available</source>
-        <translation type="unfinished"></translation>
+        <translation>saatavilla</translation>
     </message>
     <message>
         <location filename="../qml/pages/MainPage.qml" line="80"/>
         <source>unavailable</source>
-        <translation type="unfinished"></translation>
+        <translation>ei saatavilla</translation>
     </message>
     <message>
         <location filename="../qml/pages/MainPage.qml" line="84"/>
         <source>Position</source>
-        <translation type="unfinished"></translation>
+        <translation>Sijainti</translation>
     </message>
     <message>
         <location filename="../qml/pages/MainPage.qml" line="85"/>
         <source>unknown</source>
-        <translation type="unfinished"></translation>
+        <translation>tuntematon</translation>
     </message>
     <message>
         <location filename="../qml/pages/MainPage.qml" line="89"/>
@@ -118,42 +118,42 @@
     <message>
         <location filename="../qml/pages/MainPage.qml" line="128"/>
         <source>Wi-Fi</source>
-        <translation type="unfinished"></translation>
+        <translation>Wi-Fi</translation>
     </message>
     <message>
         <location filename="../qml/pages/MainPage.qml" line="185"/>
         <source>Reports</source>
-        <translation type="unfinished"></translation>
+        <translation>Raportit</translation>
     </message>
     <message>
         <location filename="../qml/pages/MainPage.qml" line="189"/>
         <source>Pending</source>
-        <translation type="unfinished"></translation>
+        <translation>Odottavat</translation>
     </message>
     <message>
         <location filename="../qml/pages/MainPage.qml" line="193"/>
         <source>Uploaded</source>
-        <translation type="unfinished"></translation>
+        <translation>Lähetetyt</translation>
     </message>
     <message>
         <location filename="../qml/pages/MainPage.qml" line="197"/>
         <source>Failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Virheelliset</translation>
     </message>
     <message>
         <location filename="../qml/pages/MainPage.qml" line="201"/>
         <source>Last report</source>
-        <translation type="unfinished"></translation>
+        <translation>Viimeisin raportti</translation>
     </message>
     <message>
         <location filename="../qml/pages/MainPage.qml" line="207"/>
         <source>View reports</source>
-        <translation type="unfinished"></translation>
+        <translation>Tarkastele raportteja</translation>
     </message>
     <message>
         <location filename="../qml/pages/MainPage.qml" line="213"/>
         <source>View map</source>
-        <translation type="unfinished"></translation>
+        <translation>Näytä kartta</translation>
     </message>
 </context>
 <context>
@@ -161,7 +161,7 @@
     <message>
         <location filename="../qml/pages/MapPage.qml" line="395"/>
         <source>Report Map</source>
-        <translation type="unfinished"></translation>
+        <translation>Raporttikartta</translation>
     </message>
     <message>
         <location filename="../qml/pages/MapPage.qml" line="632"/>
@@ -179,7 +179,7 @@
     <message>
         <location filename="../qml/pages/ReportDetailPage.qml" line="186"/>
         <source>Report %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Raportti %1</translation>
     </message>
     <message>
         <location filename="../qml/pages/ReportDetailPage.qml" line="190"/>
@@ -199,17 +199,17 @@
     <message>
         <location filename="../qml/pages/ReportDetailPage.qml" line="202"/>
         <source>Accuracy</source>
-        <translation type="unfinished"></translation>
+        <translation>Tarkkuus</translation>
     </message>
     <message>
         <location filename="../qml/pages/ReportDetailPage.qml" line="206"/>
         <source>Mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Tila</translation>
     </message>
     <message>
         <location filename="../qml/pages/ReportDetailPage.qml" line="210"/>
         <source>Endpoint</source>
-        <translation type="unfinished"></translation>
+        <translation>Palvelin</translation>
     </message>
     <message>
         <location filename="../qml/pages/ReportDetailPage.qml" line="214"/>
@@ -232,12 +232,12 @@
     <message>
         <location filename="../qml/pages/ReportsPage.qml" line="86"/>
         <source>#%1 %2</source>
-        <translation type="unfinished"></translation>
+        <translation>#%1 %2</translation>
     </message>
     <message>
         <location filename="../qml/pages/ReportsPage.qml" line="106"/>
         <source>No reports to upload</source>
-        <translation type="unfinished"></translation>
+        <translation>Ei lähetettäviä raportteja</translation>
     </message>
 </context>
 <context>
@@ -245,32 +245,32 @@
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="124"/>
         <source>About</source>
-        <translation type="unfinished"></translation>
+        <translation>Tietoja sovelluksesta</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="135"/>
         <source>Settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Asetukset</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="139"/>
         <source>Daemon</source>
-        <translation type="unfinished"></translation>
+        <translation>Taustapalvelu</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="143"/>
         <source>Allow background collection</source>
-        <translation type="unfinished"></translation>
+        <translation>Salli tiedonkeruu taustalla</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="145"/>
         <source>Keeps the collector daemon running after Stumblefish closes</source>
-        <translation type="unfinished"></translation>
+        <translation>Tiedonkeruun taustapalvelu pidetään käynnissä, vaikka Stumblefish suljettaisiin</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="146"/>
         <source>Stops the collector daemon when Stumblefish closes</source>
-        <translation type="unfinished"></translation>
+        <translation>Tiedonkeruun taustapalvelu pysäytetään, kun Stumblefish suljetaan</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="152"/>
@@ -290,22 +290,22 @@
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="162"/>
         <source>Active mode when closed</source>
-        <translation type="unfinished"></translation>
+        <translation>Pidä aktiivisena sovelluksen ollessa suljettuna</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="164"/>
         <source>Requests location fixes while running in background</source>
-        <translation type="unfinished"></translation>
+        <translation>Hakee sijaintitietoja taustalla</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="165"/>
         <source>Uses other apps&apos; fixes while running in background</source>
-        <translation type="unfinished"></translation>
+        <translation>Käyttää muiden sovellusten sijaintitietoja taustalla</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="171"/>
         <source>Pause active mode on low battery</source>
-        <translation type="unfinished"></translation>
+        <translation>Pysäytä akun varauksen ollessa alhainen</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="173"/>
@@ -320,37 +320,37 @@
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="183"/>
         <source>Permanent location fixes will drain your battery much faster that usual.</source>
-        <translation type="unfinished"></translation>
+        <translation>Jatkuva sijainninmääritys kuluttaa akkua huomattavasti tavallista enemmän.</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="190"/>
         <source>Upload</source>
-        <translation type="unfinished"></translation>
+        <translation>Tietojen lähetys</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="194"/>
         <source>Automatic upload</source>
-        <translation type="unfinished"></translation>
+        <translation>Automaattinen tiedonsiirto</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="195"/>
         <source>Every 8 hours</source>
-        <translation type="unfinished"></translation>
+        <translation>8 tunnin välein</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="201"/>
         <source>Upload when not on Wi-Fi</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Salli tiedonsiirto mobiiliverkossa</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="202"/>
         <source>Applies to automatic uploads</source>
-        <translation type="unfinished"></translation>
+        <translation>Koskee automaattista tiedonsiirtoa</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="230"/>
         <source>Map</source>
-        <translation type="unfinished"></translation>
+        <translation>Kartta</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="236"/>
@@ -360,52 +360,52 @@
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="257"/>
         <source>Use OSM tiles</source>
-        <translation type="unfinished"></translation>
+        <translation>Käytä OSM-karttaruutuja</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="266"/>
         <source>Disable map tiles</source>
-        <translation type="unfinished"></translation>
+        <translation>Poista karttaruudut käytöstä</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="276"/>
         <source>Map tiles are fetched from the configured provider and may reveal viewed map areas to that provider.</source>
-        <translation type="unfinished"></translation>
+        <translation>Karttaruudut haetaan valitulta palveluntarjoajalta, jolloin tarkastellut kartta-alueet voivat paljastua palveluntarjoajalle.</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="283"/>
         <source>Storage</source>
-        <translation type="unfinished"></translation>
+        <translation>Tallennustila</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="288"/>
         <source>Delete reports older than</source>
-        <translation type="unfinished"></translation>
+        <translation>Säilytä raportit</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="294"/>
         <source>30 days</source>
-        <translation type="unfinished"></translation>
+        <translation>30 päivää</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="298"/>
         <source>60 days</source>
-        <translation type="unfinished"></translation>
+        <translation>60 päivää</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="302"/>
         <source>180 days</source>
-        <translation type="unfinished"></translation>
+        <translation>180 päivää</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="306"/>
         <source>Never</source>
-        <translation type="unfinished"></translation>
+        <translation>Ikuisesti</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="314"/>
         <source>Prune old reports now</source>
-        <translation type="unfinished"></translation>
+        <translation>Poista vanhat raportit</translation>
     </message>
 </context>
 </TS>
