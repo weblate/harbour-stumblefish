@@ -21,7 +21,7 @@
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="50"/>
         <source>Contributors:</source>
-        <translation type="unfinished"></translation>
+        <translation>Tekijät:</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="68"/>
@@ -31,7 +31,7 @@
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="85"/>
         <source>Translate on Weblate</source>
-        <translation type="unfinished"></translation>
+        <translation>Käännä Weblatessa</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="104"/>
@@ -113,7 +113,7 @@
     <message>
         <location filename="../qml/pages/MainPage.qml" line="89"/>
         <source>Fix</source>
-        <translation type="unfinished"></translation>
+        <translation>Määritetty sijainti</translation>
     </message>
     <message>
         <location filename="../qml/pages/MainPage.qml" line="128"/>
@@ -166,12 +166,12 @@
     <message>
         <location filename="../qml/pages/MapPage.qml" line="632"/>
         <source>Pending Report</source>
-        <translation type="unfinished"></translation>
+        <translation>Odottava raportti</translation>
     </message>
     <message>
         <location filename="../qml/pages/MapPage.qml" line="646"/>
         <source>Seen today</source>
-        <translation type="unfinished"></translation>
+        <translation>Nähty tänään</translation>
     </message>
 </context>
 <context>
@@ -184,17 +184,17 @@
     <message>
         <location filename="../qml/pages/ReportDetailPage.qml" line="190"/>
         <source>Status</source>
-        <translation type="unfinished"></translation>
+        <translation>Tila</translation>
     </message>
     <message>
         <location filename="../qml/pages/ReportDetailPage.qml" line="194"/>
         <source>Time</source>
-        <translation type="unfinished"></translation>
+        <translation>Aika</translation>
     </message>
     <message>
         <location filename="../qml/pages/ReportDetailPage.qml" line="198"/>
         <source>Position</source>
-        <translation type="unfinished"></translation>
+        <translation>Sijainti</translation>
     </message>
     <message>
         <location filename="../qml/pages/ReportDetailPage.qml" line="202"/>
@@ -222,12 +222,12 @@
     <message>
         <location filename="../qml/pages/ReportsPage.qml" line="36"/>
         <source>View map</source>
-        <translation type="unfinished"></translation>
+        <translation>Näytä kartta</translation>
     </message>
     <message>
         <location filename="../qml/pages/ReportsPage.qml" line="41"/>
         <source>Clear pending</source>
-        <translation type="unfinished"></translation>
+        <translation>Tyhjennä odottavat</translation>
     </message>
     <message>
         <location filename="../qml/pages/ReportsPage.qml" line="86"/>
@@ -265,7 +265,7 @@
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="145"/>
         <source>Keeps the collector daemon running after Stumblefish closes</source>
-        <translation>Tiedonkeruun taustapalvelu pidetään käynnissä, vaikka Stumblefish suljettaisiin</translation>
+        <translation>Tiedonkeruun taustapalvelu pidetään käynnissä, vaikka Stumblefish suljetaan</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="146"/>
@@ -300,7 +300,7 @@
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="165"/>
         <source>Uses other apps&apos; fixes while running in background</source>
-        <translation>Käyttää muiden sovellusten sijaintitietoja taustalla</translation>
+        <translation>Käyttää muiden sovellusten hakemia sijaintitietoja taustalla</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="171"/>
@@ -310,7 +310,7 @@
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="173"/>
         <source>Stops active background fixes below 20% unless plugged in</source>
-        <translation type="unfinished"></translation>
+        <translation>Pysäyttää sijaintitietojen hakemisen taustalla, kun akun varaus laskee alle 20%, ellei laitetta ole liitetty laturiin</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="174"/>
@@ -320,7 +320,7 @@
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="183"/>
         <source>Permanent location fixes will drain your battery much faster that usual.</source>
-        <translation>Jatkuva sijainninmääritys kuluttaa akkua huomattavasti tavallista enemmän.</translation>
+        <translation>Jatkuva sijainninmääritys lisää akun kulutusta huomattavasti.</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="190"/>
@@ -355,7 +355,7 @@
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="236"/>
         <source>Tile URL template</source>
-        <translation type="unfinished"></translation>
+        <translation>Karttaruudukon URL-malli</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="257"/>
