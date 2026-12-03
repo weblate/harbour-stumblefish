@@ -16,7 +16,7 @@
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="41"/>
         <source>by Andrew Branson</source>
-        <translation type="unfinished"></translation>
+        <translation>Luonut Andrew Branson</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="50"/>
@@ -72,7 +72,7 @@
     <message>
         <location filename="../qml/pages/MainPage.qml" line="63"/>
         <source>Collection</source>
-        <translation type="unfinished"></translation>
+        <translation>Keruu</translation>
     </message>
     <message>
         <location filename="../qml/pages/MainPage.qml" line="67"/>
@@ -82,7 +82,7 @@
     <message>
         <location filename="../qml/pages/MainPage.qml" line="72"/>
         <source>Location</source>
-        <translation>Paikannus</translation>
+        <translation>Sijainti</translation>
     </message>
     <message>
         <location filename="../qml/pages/MainPage.qml" line="77"/>
@@ -103,7 +103,7 @@
     <message>
         <location filename="../qml/pages/MainPage.qml" line="84"/>
         <source>Position</source>
-        <translation>Sijainti</translation>
+        <translation>Paikannus</translation>
     </message>
     <message>
         <location filename="../qml/pages/MainPage.qml" line="85"/>
@@ -214,7 +214,7 @@
     <message>
         <location filename="../qml/pages/ReportDetailPage.qml" line="214"/>
         <source>Uploaded</source>
-        <translation type="unfinished"></translation>
+        <translation>Lähetetty</translation>
     </message>
 </context>
 <context>
@@ -275,17 +275,17 @@
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="152"/>
         <source>Status notifications</source>
-        <translation type="unfinished"></translation>
+        <translation>Tilailmoitukset</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="154"/>
         <source>Shows collection status while active</source>
-        <translation type="unfinished"></translation>
+        <translation>Näyttää aktiivisen keruun tilan</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="155"/>
         <source>Hides collection status notifications</source>
-        <translation type="unfinished"></translation>
+        <translation>Piilottaa keruun tilailmoitukset</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="162"/>
@@ -305,17 +305,17 @@
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="171"/>
         <source>Pause active mode on low battery</source>
-        <translation>Pysäytä akun varauksen ollessa alhainen</translation>
+        <translation>Keskeytä sijainnin määritys akun varauksen ollessa alhainen</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="173"/>
         <source>Stops active background fixes below 20% unless plugged in</source>
-        <translation>Pysäyttää sijaintitietojen hakemisen taustalla, kun akun varaus laskee alle 20%, ellei laitetta ole liitetty laturiin</translation>
+        <translation>Pysäyttää sijaintitietojen hakemisen taustalla, kun akun varaus laskee alle 20%, ellei laturia ole liitetty</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="174"/>
         <source>Keeps active background fixes running below 20%</source>
-        <translation type="unfinished"></translation>
+        <translation>Jatkaa sijainnin määrittämistä taustalla, vaikka varaus laskisi alle 20%</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="183"/>
